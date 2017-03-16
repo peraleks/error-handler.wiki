@@ -15,5 +15,3 @@
 ![](https://cloud.githubusercontent.com/assets/19615952/24013238/cbc46454-0a91-11e7-85f1-2fcddcdb2e1c.png)
 ![](https://cloud.githubusercontent.com/assets/19615952/24013449/7b57ff16-0a92-11e7-95fa-2a2c9f4282cf.png)
 ![](https://cloud.githubusercontent.com/assets/19615952/24013974/40525e28-0a94-11e7-8608-cdf85dc2b2a3.png)
-
-## [Установка >](https://github.com/peraleks/error-handler/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0)
