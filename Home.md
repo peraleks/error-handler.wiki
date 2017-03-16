@@ -1,47 +1,14 @@
-<a href="https://packagist.org/packages/peraleks/error-handler"><img src="https://poser.pugx.org/peraleks/error-handler/d/total.svg" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/peraleks/error-handler"><img src="https://poser.pugx.org/peraleks/error-handler/v/stable.svg" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/peraleks/error-handler"><img src="https://poser.pugx.org/peraleks/error-handler/license.svg" alt="License"></a>
 # ErrorHandler
-ErrorHandler - обработчик ошибок для PHP7 с возможностю расширения функциональности.
-Поддерживает все типы ошибок и исключений. Может быть использован как в крупномасштабных приложениях,
-так и в простых скриптах.
+### Обработчик ошибок для PHP7.
 
-## [Полную документацию можно прочесть в Wiki][link-wiki]
+Особенности:
+*  Обрабатывает все типы исключений и ошибок, включая фатальные.
+*  Использует отложенную инициализацию и, как следствие, оверхед для приложения очень мал.
+*  Поддерживает режимы: developvent, production, cli.
+*  Легко расширяется.
+*  Обладает высокой степенью безопасности, так как наряду с ошибками приложения обрабатывает свои внутренние ошибки.  
+*  Не зависит от других пакетов и имеет свой загрузчик классов, поэтому может использоваться без composer.
 
-## Установка
-При помощи composer:
-
-```bash
-$ composer require peraleks/error-handler
-```
-Также вы можете просто скачать и распаковать [ZIP-архив][link-zip].
-ErrorHandler предоставляет собственный загрузчик классов, поэтому будет работать
-без composer.
-
-## Простое быстрое использование
-Если установка была произведена при помощи composer и ваш индексный файл находится в корне приложения:
-```php
-require __DIR__.'/vendor/peraleks/error-handler/src/register_error_handler.inc';
-```
-Если вы скачали [ZIP-apхив][link-zip] и распаковали его рядом с индексным файлом:
-```php
-require __DIR__.'/error-handler/src/register_error_handler.inc';
-```
-
-## Проверка
-Скопируйте файл error-handler/src/all_error.inc в удобное для вас место,
-например рядом с индексным файлом и подключите:
-```php
-require __DIR__.'/all_error.inc';
-```
-Откройте файл и раскомментируйте строчку кода (двойной слеш) для требуемой ошибки. Обновите страницу в браузере.
-
-
-## Лицензия
-
-The MIT License ([MIT](LICENSE.md)).
-
-[link-zip]: https://github.com/peraleks/error-handler/archive/master.zip
-[link-wiki]: https://github.com/peraleks/error-handler/wiki
-[link-author]: https://github.com/peraleks
-
+### Немного картинок
+![](https://cloud.githubusercontent.com/assets/19615952/24005652/b011f9d6-0a7a-11e7-9a79-1adc594d45da.png)
+![error_html_1](https://cloud.githubusercontent.com/assets/19615952/24006095/d5330d9e-0a7b-11e7-9308-88965753f13f.png)
