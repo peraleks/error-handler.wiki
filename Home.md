@@ -10,6 +10,9 @@
 *  Не зависит от других пакетов и имеет свой загрузчик классов, поэтому может использоваться без composer.
 
 ### Немного картинок
-![](https://cloud.githubusercontent.com/assets/19615952/24005652/b011f9d6-0a7a-11e7-9a79-1adc594d45da.png)
-![](https://cloud.githubusercontent.com/assets/19615952/24006581/4bed250e-0a7d-11e7-90c7-e01d614d5b9c.png)
 ![](https://cloud.githubusercontent.com/assets/19615952/24007186/e85ffdfc-0a7e-11e7-990a-0569aba6d37e.png)
+![](https://cloud.githubusercontent.com/assets/19615952/24006581/4bed250e-0a7d-11e7-90c7-e01d614d5b9c.png)
+![](https://cloud.githubusercontent.com/assets/19615952/24012511/45e2e182-0a8f-11e7-87f9-72db8c6d9f1a.png)
+![](https://cloud.githubusercontent.com/assets/19615952/24012814/66154124-0a90-11e7-80d9-9174f35f98c5.png)
+
+
