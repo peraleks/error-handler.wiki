@@ -11,4 +11,4 @@
 
 ### Немного картинок
 ![](https://cloud.githubusercontent.com/assets/19615952/24005652/b011f9d6-0a7a-11e7-9a79-1adc594d45da.png)
-![error_html_1](https://cloud.githubusercontent.com/assets/19615952/24006095/d5330d9e-0a7b-11e7-9308-88965753f13f.png)
+![](https://cloud.githubusercontent.com/assets/19615952/24006581/4bed250e-0a7d-11e7-90c7-e01d614d5b9c.png)
