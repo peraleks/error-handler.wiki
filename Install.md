@@ -7,4 +7,3 @@ $ composer require peraleks/error-handler
 **_ErrorHandler_** включает собственный загрузчик классов, поэтому будет работать в любом приложении.
 
 ## [[Usage|Usage]]
-## [[Home|Home]]
