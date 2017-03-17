@@ -89,7 +89,7 @@ Peraleks\ErrorHandler\Core\ErrorHandler::instance()->addUserCallback(callable $c
 ```
 А вот внутри вашей сallbak ошибки будут обработаны.
 
-![][alert] Так как сallbak выполняется внутри  **_shutdown_function_** ошибки **E_COMPILE_WARNING** не могут быть обработаны.
+![][alert] Так как сallbak выполняется внутри  **_shutdown_function_**, фатальные ошибки и **E_COMPILE_WARNING** не могут быть обработаны.
 ## [[Error testing|Error testing]]
 
 [alert]: https://cloud.githubusercontent.com/assets/19615952/24034690/6bec42be-0b03-11e7-872e-2497d64b8335.png
