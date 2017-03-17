@@ -28,7 +28,7 @@ require __DIR__.'/vendor/peraleks/error-handler/src/Autoload/ClassLoader.php';
 ```
 ***
 ### Логирование перехваченных ошибок
-Для логирования ошибок можно воспользоваться методом `Peraleks\ErrorHandler\Core\ErrorHandler::exception()`,
+Для логирования ошибок можно воспользоваться методом `Peraleks\ErrorHandler\Core\ErrorHandler::instance()->exception()`,
 передав первым параметром объект **\Throwable**, а вторым - строку, которую уведомители воспримут как тип ошибки,
 и обработают соответствующим образом.
 
@@ -57,7 +57,7 @@ $dbh = new \PDO('mysql:host=localhost;dbname=test', 'user', 'pass');
 
 Всё дело в архитектуре **_ErrorHandler_**.
 
-Дело в том, что в задачи метода `Peraleks\ErrorHandler\Core\ErrorHandler::exception()` не входит логирование.
+Дело в том, что в задачи метода `Peraleks\ErrorHandler\Core\ErrorHandler::instance()->exception()` не входит логирование.
 Этот метод вообще назначен глобальным обработчиком исключений при помощи функции `set_exception_handler()`.
 Он просто передаёт значения своих параметров дальше.
 
