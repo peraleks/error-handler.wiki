@@ -26,6 +26,27 @@ require __DIR__.'/vendor/peraleks/error-handler/src/Autoload/ClassLoader.php';
 
 \Peraleks\ErrorHandler\Core\ErrorHandler::instance(__DIR__.'/Config/main.php');
 ```
+***
+### Логирование перехваченных ошибок
+Для логирования ошибок можно воспользоваться методом `Peraleks\ErrorHandler\Core\ErrorHandler::exception()`,
+передав первым параметром объект **\Throwable**, а вторым - строку, которую уведомители воспримут как тип ошибки,
+и обработают соответствующим образом.
+
+Например:
+```php
+use Peraleks\ErrorHandler\Core\ErrorHandler;
+
+try {
+$dbh = new \PDO('mysql:host=localhost;dbname=test', 'user', 'pass');
+} catch (\Throwable $e) {
+    ErrorHandler::instance()->exception($e, 'Database connection error');
+    // Какой-то код 
+}
+```
+**HtmlNotifier** отобразит эту ошибку так:
+
+![](https://cloud.githubusercontent.com/assets/19615952/24044212/6d19a096-0b2b-11e7-8575-48908462f687.png)
+
 
 ## [[Error testing|Error testing]]
 
