@@ -37,9 +37,13 @@ require __DIR__.'/vendor/peraleks/error-handler/src/Autoload/ClassLoader.php';
 use Peraleks\ErrorHandler\Core\ErrorHandler;
 
 try {
+
 $dbh = new \PDO('mysql:host=localhost;dbname=test', 'user', 'pass');
+
 } catch (\Throwable $e) {
+
     ErrorHandler::instance()->exception($e, 'Database connection error');
+
     // ... далее какая-то логика обработки ошибки 
 }
 ```
