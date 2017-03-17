@@ -87,6 +87,9 @@ $dbh = new \PDO('mysql:host=localhost;dbname=test', 'user', 'pass');
 ```php
 Peraleks\ErrorHandler\Core\ErrorHandler::instance()->addUserCallback(callable $callback)
 ```
+А вот внутри вашей сallbak ошибки будут обработаны.
+
+![][alert]  
 ## [[Error testing|Error testing]]
 
 [alert]: https://cloud.githubusercontent.com/assets/19615952/24034690/6bec42be-0b03-11e7-872e-2497d64b8335.png
