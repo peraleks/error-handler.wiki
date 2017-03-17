@@ -14,4 +14,5 @@ include __DIR__.'/all_error.inc';
 /** [1]----------------  Error ------------------ exception_handler */
 undefined_function();
 ```
+Обновите страницу в браузере.
 ## [[Configuration|Configuration]]
