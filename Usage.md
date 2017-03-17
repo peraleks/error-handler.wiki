@@ -27,6 +27,6 @@ require __DIR__.'/vendor/peraleks/error-handler/src/Autoload/ClassLoader.php';
 \Peraleks\ErrorHandler\Core\ErrorHandler::instance(__DIR__.'/Config/main.php');
 ```
 
-[[Error testing|Error testing]]
+## [[Error testing|Error testing]]
 
 [alert]: https://cloud.githubusercontent.com/assets/19615952/24034690/6bec42be-0b03-11e7-872e-2497d64b8335.png
