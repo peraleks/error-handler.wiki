@@ -27,10 +27,9 @@ require __DIR__.'/vendor/peraleks/error-handler/src/Autoload/ClassLoader.php';
 \Peraleks\ErrorHandler\Core\ErrorHandler::instance(__DIR__.'/Config/main.php');
 ```
 ***
-### Логирование перехваченных ошибок
-Для логирования ошибок можно воспользоваться методом `Peraleks\ErrorHandler\Core\ErrorHandler::instance()->exception()`,
-передав первым параметром объект **\Throwable**, а вторым - строку, которую уведомители воспримут как тип ошибки,
-и обработают соответствующим образом.
+### Логирование перехваченных исключений
+Часто возникает потребность просто залогировать ошибку пойманную конструкцией `try {} catch ()`.
+Для этого можно воспользоваться методом `Peraleks\ErrorHandler\Core\ErrorHandler::instance()->exception()`, передав первым параметром объект **\Throwable**, а вторым - строку, которую уведомители воспримут как тип ошибки, и отобразят соответствующим образом.
 
 Например:
 ```php
