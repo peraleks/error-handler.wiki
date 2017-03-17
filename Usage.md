@@ -57,7 +57,7 @@ $dbh = new \PDO('mysql:host=localhost;dbname=test', 'user', 'pass');
 
 Всё дело в архитектуре **_ErrorHandler_**.
 
-Дело в том, что в задачи метода `Peraleks\ErrorHandler\Core\ErrorHandler::instance()->exception()` не входит логирование.
+В задачи метода `Peraleks\ErrorHandler\Core\ErrorHandler::instance()->exception()` не входит логирование.
 Этот метод вообще назначен глобальным обработчиком исключений при помощи функции `set_exception_handler()`.
 Он просто передаёт значения своих параметров дальше.
 
