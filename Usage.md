@@ -28,7 +28,7 @@ require __DIR__.'/vendor/peraleks/error-handler/src/Autoload/ClassLoader.php';
 ***
 ### Логирование перехваченных исключений
 Часто возникает потребность просто залогировать ошибку, пойманную конструкцией `try {} catch ()`.<br>
-Для этого можно воспользоваться методом `Peraleks\ErrorHandler\Core\ErrorHandler::instance()->exception()`, передав первым параметром объект **\Throwable**, а вторым - строку, которую уведомители воспримут как тип ошибки, и отобразят соответствующим образом.
+Для этого можно воспользоваться методом ` Peraleks\ErrorHandler\Core\ErrorHandler::instance()->exception()`, передав первым параметром объект **\Throwable**, а вторым - строку, которую уведомители воспримут как тип ошибки, и отобразят соответствующим образом.
 
 Например:
 ```php
@@ -82,10 +82,10 @@ $dbh = new \PDO('mysql:host=localhost;dbname=test', 'user', 'pass');
 
 Но есть некоторая особенность: пользовательские обработчики ошибок и исключений, зарегистрированные в скрипте не будут работать внутри таких функций.
 
-Соответственно **_ErrorHandler_** не сможет обработать ошибки **_shutdown_function_** зарегистрированной пользователем.
+Соответственно **_ErrorHandler_** не сможет обработать ошибки в **_shutdown_function_** зарегистрированной пользователем.
 Поэтому вам не стоит регистрировать ещё одну **_shutdown_function_**, а можно просто добавить сallbak, воспользовавшись методом:
 ```php
-Peraleks\ErrorHandler\Core\ErrorHandler::instance()->addUserCallback(callable $callback)`
+Peraleks\ErrorHandler\Core\ErrorHandler::instance()->addUserCallback(callable $callback)
 ```
 ## [[Error testing|Error testing]]
 
