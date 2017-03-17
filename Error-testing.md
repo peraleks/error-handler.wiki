@@ -8,5 +8,5 @@ include __DIR__.'all_error.inc';
 В файле раскомментируйте строчку кода, генерирующую ошибку, которую вы хотите протестировать:
 ```php
 /** [1]----------------  Error ------------------ exception_handler */
-undefined_function();   <- uncomment|раскомментируйте 
+undefined_function();   // <- uncomment|раскомментируйте 
 ```
