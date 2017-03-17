@@ -40,7 +40,7 @@ try {
 $dbh = new \PDO('mysql:host=localhost;dbname=test', 'user', 'pass');
 } catch (\Throwable $e) {
     ErrorHandler::instance()->exception($e, 'Database connection error');
-    // Какой-то код 
+    // ... далее какая-то логика обработки ошибки 
 }
 ```
 **HtmlNotifier** отобразит эту ошибку так:
