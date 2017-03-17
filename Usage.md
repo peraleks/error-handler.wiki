@@ -79,10 +79,14 @@ $dbh = new \PDO('mysql:host=localhost;dbname=test', 'user', 'pass');
 
 
 Когда нужно организовать какой-либо функционал, который будет выполняться каждый раз при завершении скрипта, некоторые разработчики используют **_shutdown_function_**. Таких функций можно назначить несколько. Все они выполнятся в порядке очереди.
+
 Но есть некоторая особенность: пользовательские обработчики ошибок и исключений, зарегистрированные в скрипте не будут работать внутри таких функций.
+
 Соответственно **_ErrorHandler_** не сможет обработать ошибки **_shutdown_function_** зарегистрированной пользователем.
-Поэтому вам не стоит регистрировать ещё одну **_shutdown_function_**, а можно просто добавить сallbak, воспользовавшись методом
-`Peraleks\ErrorHandler\Core\ErrorHandler::instance()->addUserCallback(callable $callback)`
+Поэтому вам не стоит регистрировать ещё одну **_shutdown_function_**, а можно просто добавить сallbak, воспользовавшись методом:
+```php
+Peraleks\ErrorHandler\Core\ErrorHandler::instance()->addUserCallback(callable $callback)`
+```
 ## [[Error testing|Error testing]]
 
 [alert]: https://cloud.githubusercontent.com/assets/19615952/24034690/6bec42be-0b03-11e7-872e-2497d64b8335.png
