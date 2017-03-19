@@ -1,3 +1,7 @@
+Файл _configCLI.php_ возвращает массив уведомителей для **_cli_** режима PHP.
+
+По умолчанию содержит только [CliNotifier](https://github.com/peraleks/error-handler/wiki/CliNotifier).
+
 ***
 * **Config**
     * _configCLI.php_
