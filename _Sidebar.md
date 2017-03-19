@@ -1,7 +1,7 @@
 [Home](https://github.com/peraleks/error-handler/wiki)<br>
 [Install](https://github.com/peraleks/error-handler/wiki/Install)<br>
 [Usage](https://github.com/peraleks/error-handler/wiki/Usage)<br>
-[Error Testing](https://github.com/peraleks/error-handler/wiki/Error Testing)<br>
+[Error Testing](https://github.com/peraleks/error-handler/wiki/Error-testing)<br>
 
 ***
 * **Config**
