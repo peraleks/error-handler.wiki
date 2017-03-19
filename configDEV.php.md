@@ -1,7 +1,7 @@
-HtmlNotifier
-BrowserConsoleNotifier
-TailNotifier
-FileNotifier
+* HtmlNotifier
+* BrowserConsoleNotifier
+* TailNotifier
+* FileNotifier
 
 ***
 * **Config**
