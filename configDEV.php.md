@@ -1,20 +1,7 @@
-```php
- \Peraleks\ErrorHandler\Notifiers\HtmlNotifier::class => [
-        ...
-    ],
-
-    \Peraleks\ErrorHandler\Notifiers\BrowserConsoleNotifier::class => [
-        ...
-    ],
-
-    \Peraleks\ErrorHandler\Notifiers\TailNotifier::class => [
-        ...
-    ],
-
-    \Peraleks\ErrorHandler\Notifiers\FileNotifier::class => [
-        ...
-    ]
-```
+HtmlNotifier
+BrowserConsoleNotifier
+TailNotifier
+FileNotifier
 
 ***
 * **Config**
