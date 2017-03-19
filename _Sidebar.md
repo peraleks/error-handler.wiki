@@ -3,7 +3,7 @@
 [Usage](https://github.com/peraleks/error-handler/wiki/Usage)<br>
 [Error Testing](https://github.com/peraleks/error-handler/wiki/Error-testing)<br>
 
-[**________ Configuration ________**](https://github.com/peraleks/error-handler/wiki/Configuration)
+[**__________ Configuration __________**](https://github.com/peraleks/error-handler/wiki/Configuration)
 * **Config**
     * [_configCLI.php_](https://github.com/peraleks/error-handler/wiki/configCLI.php)
     * [_configDEV.php_](https://github.com/peraleks/error-handler/wiki/configDEV.php)
