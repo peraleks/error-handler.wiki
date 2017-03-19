@@ -1,4 +1,4 @@
-Файл _configDEV.php_ возвращает массив уведомителей для **_production_** режима приложения.
+Файл _configPROD.php_ возвращает массив уведомителей для **_production_** режима приложения.
 #
 По умолчанию содержит:
 * [FileNotifier](https://github.com/peraleks/error-handler/wiki/FileNotifier),
