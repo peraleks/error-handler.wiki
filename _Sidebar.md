@@ -17,4 +17,4 @@
     * [HtmlNotifier](https://github.com/peraleks/error-handler/wiki/HtmlNotifier)<br>
     * [ServerErrorNotifier](https://github.com/peraleks/error-handler/wiki/ServerErrorNotifier)<br>
     * [TailNotifier](https://github.com/peraleks/error-handler/wiki/TailNotifier)<br>
-[**___________ _Configuration_ __________**](https://github.com/peraleks/error-handler/wiki/Configuration)
+[**___________ _Extension_ __________**](https://github.com/peraleks/error-handler/wiki/Configuration)
