@@ -1,3 +1,13 @@
+Выводит ошибки в терминал в виде цветного текста.
+
+```php
+    \Peraleks\ErrorHandler\Notifiers\CliNotifier::class => [
+        'enabled'      => E_ALL,
+        'handleTrace'  => $trace,
+        'simpleTrace'  => true,
+        'stringLength' => 80,
+    ],
+```
 
 | _параметр_ | _тип_ | _значение_ |
 |-|-|-|
