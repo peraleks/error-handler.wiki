@@ -6,6 +6,8 @@
     * _configPROD.php_
     * _main.php_
 
+***
+
 ### main.php
 Файл _main.php_ является главным конфигурационным файлом. Его полное имя должно быть передано в `\Peraleks\ErrorHandler\Core\ErrorHandler::instance($file)` при подключении **_ErrorHandler_**.
 
