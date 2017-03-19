@@ -1,8 +1,8 @@
 Файл _configDEV.php_ возвращает массив уведомителей для **_development_** режима приложения.
 #
 По умолчанию содержит:
-* [BrowserConsoleNotifier](https://github.com/peraleks/error-handler/wiki/BrowserConsoleNotifier),
 * [HtmlNotifier](https://github.com/peraleks/error-handler/wiki/HtmlNotifier),
+* [BrowserConsoleNotifier](https://github.com/peraleks/error-handler/wiki/BrowserConsoleNotifier),
 * [TailNotifier](https://github.com/peraleks/error-handler/wiki/TailNotifier) - отключен,
 * [FileNotifier](https://github.com/peraleks/error-handler/wiki/FileNotifier) - отключен.
 #
