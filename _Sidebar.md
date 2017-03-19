@@ -4,14 +4,14 @@
 [Error Testing](https://github.com/peraleks/error-handler/wiki/Error-testing)<br>
 
 ***
-####  [Configuration](https://github.com/peraleks/error-handler/wiki/Configuration)
-***
+[**Configuration**](https://github.com/peraleks/error-handler/wiki/Configuration)
+# 
 * **Config**
     * [_configCLI.php_](https://github.com/peraleks/error-handler/wiki/configCLI.php)
     * [_configDEV.php_](https://github.com/peraleks/error-handler/wiki/configDEV.php)
     * [_configPROD.php_](https://github.com/peraleks/error-handler/wiki/configPROD.php)
     * [_main.php_](https://github.com/peraleks/error-handler/wiki/main.php)
-
+# 
 * **Notifiers configuration**
     * [BrowserConsoleNotifier](https://github.com/peraleks/error-handler/wiki/HtmlNotifier)<br>
     * [CliNotifier](https://github.com/peraleks/error-handler/wiki/CliNotifier)<br>
