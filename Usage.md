@@ -10,14 +10,16 @@ require __DIR__.'/vendor/peraleks/error-handler/src/register_error_handler.inc';
 ### Стандартное подключение
 * Скопируйте папку **/vendor/peraleks/error-handler/src/Config** в удобное для вас место.
 * Скопируйте код из файла **/vendor/peraleks/error-handler/src/register_error_handler.inc** в ваш индексный файл.
-* Скорректируйте пути к файлу загрузчика классов и конфигурации. Например если у вас получилась такая структура папок:
+* Скорректируйте пути к файлу загрузчика классов и конфигурации.
+
+Например, если у вас получилась такая структура папок:
 
     * **Application_folder**
         * **Config**
         * **vendor**
         * _index.php_
 
-Код будет выглядеть так:
+Код должен выглядеть так:
 ```php
 require __DIR__.'/vendor/peraleks/error-handler/src/Autoload/ClassLoader.php';
 
