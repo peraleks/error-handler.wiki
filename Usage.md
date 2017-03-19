@@ -89,7 +89,7 @@ $dbh = new \PDO('mysql:host=localhost;dbname=test', 'user', 'pass');
 ```php
 Peraleks\ErrorHandler\Core\ErrorHandler::instance()->addUserCallback(callable $callback)
 ```
-А вот внутри вашей сallbak ошибки будут обработаны.
+Внутри вашей сallbak ошибки будут обработаны.
 
 ![][alert] Так как сallbak выполняется внутри  **_shutdown_function_**, фатальные ошибки и **E_COMPILE_WARNING** не могут быть обработаны.
 ## [[Error testing|Error testing]]
