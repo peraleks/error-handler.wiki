@@ -50,4 +50,24 @@ if (PHP_SAPI === 'cli') {
 ![][alert] Для того чтобы инвертировать константу **'DEVELOPMENT_MODE'** в **'PRODUCTION_MODE'**, надо поменять местами строчки `$config = __DIR__.'/configDEV.php';` и `$config = __DIR__.'/configPROD.php';`<br>
 Конечно же вы вправе написать полностью свою собственную логику выбора **режима**. Например в зависимости от IP-адреса или типа клиента, cookie и т.д.
 
+```php
+$trace = E_ERROR | E_RECOVERABLE_ERROR;
+```
+В этой строке переменной `$trace` присваивается [битовая маска](http://php.net/manual/ru/language.operators.bitwise.php),
+определяющая для каких ошибок надо показать стек вызовов. Переменная будет использована в дополнительных подключаемых файлах (_configCLI.php_, _configDEV.php_, _configPROD.php_).
+
+Далее формируется и возвращается массив конфигурации.
+```php
+return [
+    'SELF_LOG_FILE'   => '',
+    'ERROR_REPORTING' => E_ALL,
+    'APP_DIR'         => 'default',
+    'NOTIFIERS'       => require $config,
+    'MODE'            => $mode ?? 'prod',
+];
+```
+Параметр `'SELF_LOG_FILE'` задаёт полное имя файла, в который **_ErrorHandler_** будет записывать свои внутренние ошибки. Если передана пустая строка, будет назначено значение по умолчанию `$_SERVER['DOCUMENT_ROOT'].'/error_handler_xxxxxxxxxx.log'`, где `xxxxxxxxxx` crc32-хеш, добавленный из соображений безопасности.<br>
+
+`'ERROR_REPORTING'` - битовая маска, определяющая какие ошибки будут обработаны. Аналогия [error_reporting](http://php.net/manual/ru/errorfunc.configuration.php#ini.error-reporting) в PHP.
+ 
 [alert]: https://cloud.githubusercontent.com/assets/19615952/24034690/6bec42be-0b03-11e7-872e-2497d64b8335.png
