@@ -5,7 +5,7 @@
     * [_configPROD.php_](https://github.com/peraleks/error-handler/wiki/configPROD.php)
     * [_main.php_](https://github.com/peraleks/error-handler/wiki/main.php)
 ***
-* **Notifiers**
+* **Notifiers configuration**
     * [BrowserConsoleNotifier](https://github.com/peraleks/error-handler/wiki/HtmlNotifier)<br>
     * [CliNotifier](https://github.com/peraleks/error-handler/wiki/CliNotifier)<br>
     * [FileNotifier](https://github.com/peraleks/error-handler/wiki/FileNotifier)<br>
