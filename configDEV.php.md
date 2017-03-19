@@ -6,7 +6,7 @@
 * [TailNotifier](https://github.com/peraleks/error-handler/wiki/TailNotifier) - отключен,
 * [FileNotifier](https://github.com/peraleks/error-handler/wiki/FileNotifier) - отключен.
 #
-В этом режиме также можно использовать: --
+В этом режиме также можно использовать:
 
 ***
 * **Config**
