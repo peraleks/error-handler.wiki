@@ -14,10 +14,10 @@ require __DIR__.'/vendor/peraleks/error-handler/src/register_error_handler.inc';
 
 Например, если у вас получилась такая структура папок:
 
-    * **Application_folder**
-        * **Config**
-        * **vendor**
-        * _index.php_
+* **Application_folder**
+    * **Config**
+    * **vendor**
+    * _index.php_
 
 Код должен выглядеть так:
 ```php
