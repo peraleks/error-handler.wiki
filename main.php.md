@@ -64,5 +64,13 @@ return [
 **`'NOTIFIERS'`** - массив уведомителей, который вернёт один из подключенных конфигурационных файлов (_configCLI.php_, _configDEV.php_, _configPROD.php_).
 
 Параметр **`'MODE'`** требуется только для внутреннего обработчика ошибок. Если передана строка `'dev'` внутренняя ошибка будет не только записана в лог-файл но и показана в браузере.
+
+***
+* **Config**
+    * [_configCLI.php_](https://github.com/peraleks/error-handler/wiki/configCLI.php)
+    * [_configDEV.php_](https://github.com/peraleks/error-handler/wiki/configDEV.php)
+    * [_configPROD.php_](https://github.com/peraleks/error-handler/wiki/configPROD.php)
+    * _main.php_
+***
  
 [alert]: https://cloud.githubusercontent.com/assets/19615952/24034690/6bec42be-0b03-11e7-872e-2497d64b8335.png
