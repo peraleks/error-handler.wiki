@@ -1,12 +1,11 @@
 Файл _configDEV.php_ возвращает массив уведомителей для **_production_** режима приложения.
 #
 По умолчанию содержит:
-* [ServerErrorNotifier](https://github.com/peraleks/error-handler/wiki/ServerErrorNotifier),
-* [HtmlNotifier](https://github.com/peraleks/error-handler/wiki/HtmlNotifier),
-* [TailNotifier](https://github.com/peraleks/error-handler/wiki/TailNotifier) - отключен,
- - отключен.
+* [FileNotifier](https://github.com/peraleks/error-handler/wiki/FileNotifier),
+* [ServerErrorNotifier](https://github.com/peraleks/error-handler/wiki/ServerErrorNotifier).
 #
 В этом режиме также можно использовать:
+* [TailNotifier](https://github.com/peraleks/error-handler/wiki/TailNotifier).
 
 ***
 * **Config**
