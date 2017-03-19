@@ -4,7 +4,7 @@
 [Error Testing](https://github.com/peraleks/error-handler/wiki/Error-testing)<br>
 
 ***
-[**Configuration**](https://github.com/peraleks/error-handler/wiki/Configuration)
+[Configuration](https://github.com/peraleks/error-handler/wiki/Configuration)
 # 
 * **Config**
     * [_configCLI.php_](https://github.com/peraleks/error-handler/wiki/configCLI.php)
