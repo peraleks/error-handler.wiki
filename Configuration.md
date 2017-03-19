@@ -66,10 +66,12 @@ return [
     'MODE'            => $mode ?? 'prod',
 ];
 ```
-Параметр `'SELF_LOG_FILE'` задаёт полное имя файла, в который **_ErrorHandler_** будет записывать свои внутренние ошибки. Если передана пустая строка, будет назначено значение по умолчанию `$_SERVER['DOCUMENT_ROOT'].'/error_handler_xxxxxxxxxx.log'`, где `xxxxxxxxxx` crc32-хеш, добавленный из соображений безопасности.<br>
+Параметр **`'SELF_LOG_FILE'`** задаёт полное имя файла, в который **_ErrorHandler_** будет записывать свои внутренние ошибки. Если передана пустая строка, будет назначено значение по умолчанию, равное `$_SERVER['DOCUMENT_ROOT'].'/error_handler_xxxxxxxxxx.log'`, где `xxxxxxxxxx` crc32-хеш, добавленный из соображений безопасности.<br>
 
-`'ERROR_REPORTING'` - битовая маска, определяющая какие ошибки будут обработаны. Аналогия [error_reporting](http://php.net/manual/ru/errorfunc.configuration.php#ini.error-reporting) в PHP.
+**`'ERROR_REPORTING'`** - битовая маска, определяющая какие ошибки будут обработаны. Аналогия [error_reporting](http://php.net/manual/ru/errorfunc.configuration.php#ini.error-reporting) в PHP.
 
-`'APP_DIR'` - полный путь к корневой папке вашего приложения. Используется уведомителями для сокращённого показа имён файлов в отчёте (для удобства), и больше ни на что не влияет. Если передана строка 'default' значение будет равно `dirname($_SERVER['DOCUMENT_ROOT'])`.
+**`'APP_DIR'`** - полный путь к корневой папке вашего приложения. Используется уведомителями для сокращённого показа имён файлов в отчёте (для удобства), и больше ни на что не влияет. Если передана строка 'default' будет назначено значение по умолчанию, равное `dirname($_SERVER['DOCUMENT_ROOT'])`.
+
+**`'NOTIFIERS'`** - массив уведомителей, который вернёт один из подключенных конфигурационных файлов (_configCLI.php_, _configDEV.php_, _configPROD.php_).
  
 [alert]: https://cloud.githubusercontent.com/assets/19615952/24034690/6bec42be-0b03-11e7-872e-2497d64b8335.png
