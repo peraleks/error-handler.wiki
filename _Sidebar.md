@@ -11,7 +11,7 @@
     * [_main.php_](https://github.com/peraleks/error-handler/wiki/main.php)
 # 
 * **Notifiers**
-    * [BrowserConsoleNotifier](https://github.com/peraleks/error-handler/wiki/HtmlNotifier)<br>
+    * [BrowserConsoleNotifier](https://github.com/peraleks/error-handler/wiki/BrowserConsoleNotifier)<br>
     * [CliNotifier](https://github.com/peraleks/error-handler/wiki/CliNotifier)<br>
     * [FileNotifier](https://github.com/peraleks/error-handler/wiki/FileNotifier)<br>
     * [HtmlNotifier](https://github.com/peraleks/error-handler/wiki/HtmlNotifier)<br>
