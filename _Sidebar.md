@@ -2,7 +2,6 @@
 [Install](https://github.com/peraleks/error-handler/wiki/Install)<br>
 [Usage](https://github.com/peraleks/error-handler/wiki/Usage)<br>
 [Error Testing](https://github.com/peraleks/error-handler/wiki/Error-testing)<br>
-#### [Extension](https://github.com/peraleks/error-handler/wiki/Error-testing)<br>
 
 [**___________ _Configuration_ __________**](https://github.com/peraleks/error-handler/wiki/Configuration)
 * **Config**
@@ -18,3 +17,5 @@
     * [HtmlNotifier](https://github.com/peraleks/error-handler/wiki/HtmlNotifier)<br>
     * [ServerErrorNotifier](https://github.com/peraleks/error-handler/wiki/ServerErrorNotifier)<br>
     * [TailNotifier](https://github.com/peraleks/error-handler/wiki/TailNotifier)<br>
+
+### [Extension](https://github.com/peraleks/error-handler/wiki/Error-testing)<br>
