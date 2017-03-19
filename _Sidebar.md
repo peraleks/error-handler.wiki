@@ -1,3 +1,5 @@
+[Home](https://github.com/peraleks/error-handler/wiki)<br>
+[Install](https://github.com/peraleks/error-handler/wiki/Install)
 ***
 * **Config**
     * [_configCLI.php_](https://github.com/peraleks/error-handler/wiki/configCLI.php)
