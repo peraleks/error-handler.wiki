@@ -15,3 +15,6 @@
 | 'phpNativeTrace' | `bool` | Показывать стандартный для PHP формат стека вызовов, вместо формата уведомителя.<br> **Выключить**: `false`, или закомментировать.  |
 | 'timeFormat' | `string` | Формат времени ([см. date()](http://php.net/manual/ru/function.date.php)).<br> **По умолчанию:**  `d-M-o H:i:s O`. |
 | 'file' | `string` | Полное имя файла, куда будут записаны ошибки.<br> **По умолчанию:**  должен быть обязательно задан, иначе будет сгенерировано внутренне исключение: _"FileNotifier: the property 'file'=> must be defined_". И уведомитель будет пропущен. |
+***
+![](https://cloud.githubusercontent.com/assets/19615952/24090403/d30f5478-0d50-11e7-809b-813d92dcb320.png)
+***
