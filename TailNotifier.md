@@ -1,4 +1,5 @@
-TailNotifier
+Записывает форматированные ошибки в файл, которые можно просматривать в терминале с помощью команды `tail -f`. Сокращает запись повторяющейся ошибки.<br>
+Расширяет [CliNotifier](https://github.com/peraleks/error-handler/wiki/CliNotifier).
 
 ```php
     \Peraleks\ErrorHandler\Notifiers\TailNotifier::class => [
@@ -17,3 +18,7 @@ TailNotifier
 | 'simpleTrace' | `bool` | Показывать стек вызовов без подробного описания параметров, только их количество.<br> **Выключить**: `false`, или закомментировать.  |
 | 'timeFormat' | `string` | Формат времени ([см. date()](http://php.net/manual/ru/function.date.php)).<br> **По умолчанию:**  `H:i:s`. |
 | 'file' | `string` | Полное имя файла, куда будут записаны ошибки.<br> **По умолчанию:**  должен быть обязательно задан, иначе будет сгенерировано внутренне исключение: _"TailNotifier: the property 'file'=> must be defined_", и уведомитель будет пропущен. |
+
+***
+![2017-03-20_120250](https://cloud.githubusercontent.com/assets/19615952/24093514/3c1bdd06-0d65-11e7-8f66-0803551b5848.png)
+***
