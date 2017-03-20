@@ -35,7 +35,13 @@
 | 'arrayLevel' | `int` | Максимальная вложенность массивов, которая будет доступна для расширенного просмотра по клику. <br> **По умолчанию:** `2`. |
 ***
 ![](https://cloud.githubusercontent.com/assets/19615952/24006581/4bed250e-0a7d-11e7-90c7-e01d614d5b9c.png)
+***
 ![](https://cloud.githubusercontent.com/assets/19615952/24013238/cbc46454-0a91-11e7-85f1-2fcddcdb2e1c.png)
 ***
+![](https://cloud.githubusercontent.com/assets/19615952/24092029/d58738e0-0d5c-11e7-9c80-6b3808249ee3.png)
+***
+![](https://cloud.githubusercontent.com/assets/19615952/24092175/a17c791a-0d5d-11e7-8ea4-d279d37e2db3.png)
+***
+
 
 [alert]: https://cloud.githubusercontent.com/assets/19615952/24034690/6bec42be-0b03-11e7-872e-2497d64b8335.png
