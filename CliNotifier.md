@@ -18,5 +18,5 @@
 ***
 ![](https://cloud.githubusercontent.com/assets/19615952/24013974/40525e28-0a94-11e7-8608-cdf85dc2b2a3.png)
 ***
-![](https://cloud.githubusercontent.com/assets/19615952/24089866/172fc8e0-0d4c-11e7-8e0c-f08d2447f364.png)
+![](https://cloud.githubusercontent.com/assets/19615952/24089880/4e831540-0d4c-11e7-9ea8-09c0d983678b.png)
 ***
