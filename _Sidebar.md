@@ -19,4 +19,4 @@
     * [TailNotifier](https://github.com/peraleks/error-handler/wiki/TailNotifier)
 ***
 ### [Extension](https://github.com/peraleks/error-handler/wiki/Error-testing)
-### [ToDo](https://github.com/peraleks/error-handler/wiki/Error-testing)
+### [To do](https://github.com/peraleks/error-handler/wiki/Error-testing)
