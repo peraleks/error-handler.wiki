@@ -17,3 +17,5 @@ $error500 = E_ERROR | E_PARSE | E_CORE_ERROR | E_COMPILE_ERROR | E_USER_ERROR | 
 | 'header' | `string` | Заголовок HTTP, который будет отправлен в клиенту.<br> **По умолчанию:** `HTTP/1.1 500 Internal Server Error`. |
 | 'includeFile' | `string` | Файл, который выводит в браузер, страницу, уведомляющую пользователя о том, что на сервере произошла ошибка. .<br> **По умолчанию:** `View/serverError500.php`. |
 ***
+![](https://cloud.githubusercontent.com/assets/19615952/24094637/a39a1a38-0d6a-11e7-9c84-bbe5ee6f9d93.png)
+***
