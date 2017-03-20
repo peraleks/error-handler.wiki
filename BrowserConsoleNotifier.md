@@ -1,6 +1,6 @@
 Выводит ошибки в консоль браузера.
 ***
-![][alert] Если вы используете в вашем приложении [fastcgi_finish_request()](http://php.net/manual/ru/function.fastcgi-finish-request.php) для завершения обработки запроса, то в режиме `'deferredView'` ошибки не будут отображены в браузере, так как их вывод будет осуществляться после завершения соединения.
+![][alert] Если вы используете в вашем приложении [fastcgi_finish_request()](http://php.net/manual/ru/function.fastcgi-finish-request.php) для завершения обработки запроса, то в режиме `'deferredView'` ошибки не будут отображены в консоли браузера, так как их вывод будет осуществляться после завершения соединения.
 Чтобы избежать этого предварительно сделайте вывод накопленных ошибок.
 ```php
     \Peraleks\ErrorHandler\Core\ErrorHandler::instance()->invokeDeferred();
